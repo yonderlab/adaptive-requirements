@@ -1,5 +1,11 @@
 # @kotaio/adaptive-requirements-engine
 
+## 4.1.1
+
+### Patch Changes
+
+- [#90](https://github.com/yonderlab/adaptive-requirements/pull/90) [`9b9ca8b`](https://github.com/yonderlab/adaptive-requirements/commit/9b9ca8b67eed97a0fb40406a40d4ca50352abdcb) Thanks [@jbyrnekota](https://github.com/jbyrnekota)! - A phone number from outside `phoneConfig.countries` now gets an error that names the allowed countries when there are three or fewer (`Enter a phone number from one of these countries: Ireland, United Kingdom`). Longer lists keep the generic message.
+
 ## 4.1.0
 
 ### Minor Changes
