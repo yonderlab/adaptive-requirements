@@ -1,5 +1,12 @@
 # @kotaio/adaptive-form
 
+## 3.0.2
+
+### Patch Changes
+
+- Updated dependencies [[`9b9ca8b`](https://github.com/yonderlab/adaptive-requirements/commit/9b9ca8b67eed97a0fb40406a40d4ca50352abdcb)]:
+  - @kotaio/adaptive-requirements-engine@4.1.1
+
 ## 3.0.1
 
 ### Patch Changes
