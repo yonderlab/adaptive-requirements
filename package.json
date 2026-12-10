@@ -34,9 +34,15 @@
   "packageManager": "pnpm@9.9.0",
   "pnpm": {
     "overrides": {
-      "fast-uri@3": "^3.1.6",
+      "cross-spawn@7": "^7.1.0",
+      "fast-uri@3": "^3.1.9",
+      "glob@13": "^14.0.6",
       "js-yaml@3": "^3.15.2",
-      "js-yaml@4": "^4.3.2"
+      "js-yaml@4": "^4.3.2",
+      "minimatch@10": "^11.0.1",
+      "source-map-js@1": "^1.2.2",
+      "tinypool@2": "^2.1.2",
+      "undici@7": "^7.30.1"
     }
   }
 }
